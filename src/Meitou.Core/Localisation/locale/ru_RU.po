@@ -3078,8 +3078,8 @@ msgstr "Выберите выпуск, чтобы прочитать замет�
 msgid "Select all"
 msgstr "Выбрать все"
 
-msgid "Select characters and press the interface (the game's left button). Binding it elsewhere moves the other buttons along."
-msgstr "Выберите персонажей и нажмите интерфейс (левая кнопка в игре). Если назначить её на другое, остальные кнопки сдвинутся."
+msgid "Select characters in the world. The interface always keeps the left mouse button."
+msgstr "Выбор персонажей в мире. Интерфейс всегда нажимается левой кнопкой мыши."
 
 msgid "Select none"
 msgstr "Снять выбор"

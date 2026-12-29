@@ -1795,8 +1795,8 @@ msgstr "贴花范围内的每块地形都会绘制血迹，而不只是最近的
 msgid "Keep the lamps of building interiors lit by day too. Stealth counts their light."
 msgstr "白天也点亮建筑内部的灯。潜行判定会把它们的灯光算进去。"
 
-msgid "Select characters and press the interface (the game's left button). Binding it elsewhere moves the other buttons along."
-msgstr "选择角色并按下界面键（游戏里的左键）。改绑到别处时，其余按键会随之顺延。"
+msgid "Select characters in the world. The interface always keeps the left mouse button."
+msgstr "在世界中选择角色。界面始终使用鼠标左键。"
 
 msgid "Give orders and open menus (the game's right button)."
 msgstr "下达指令、打开菜单（游戏里的右键）。"

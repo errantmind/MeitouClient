@@ -3078,8 +3078,8 @@ msgstr "Seleziona una versione per leggerne le note."
 msgid "Select all"
 msgstr "Seleziona tutto"
 
-msgid "Select characters and press the interface (the game's left button). Binding it elsewhere moves the other buttons along."
-msgstr "Seleziona i personaggi e aziona l'interfaccia (il pulsante sinistro del gioco). Assegnarlo altrove sposta gli altri pulsanti."
+msgid "Select characters in the world. The interface always keeps the left mouse button."
+msgstr "Seleziona i personaggi nel mondo. L'interfaccia mantiene sempre il pulsante sinistro del mouse."
 
 msgid "Select none"
 msgstr "Deseleziona tutto"

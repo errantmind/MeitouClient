@@ -246,7 +246,7 @@ static class SettingHints
         InputAction.ZoomIn => "Move the view closer.",
         InputAction.ZoomOut => "Move the view farther away.",
         InputAction.Orbit => "Hold and move the mouse to turn the camera.",
-        InputAction.Select => "Select characters and press the interface (the game's left button). Binding it elsewhere moves the other buttons along.",
+        InputAction.Select => "Select characters in the world. The interface always keeps the left mouse button.",
         InputAction.Command => "Give orders and open menus (the game's right button).",
         InputAction.ToggleFreeCamera => "Switch between orbit and free camera movement.",
         InputAction.Pause => "Pause or resume the simulation.",

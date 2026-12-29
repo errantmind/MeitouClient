@@ -612,7 +612,7 @@ public sealed class InputBindings
     /// <see cref="GameHotkeys.Handles"/>; build mode's keys, <see cref="IsBuildMap"/>; the host's settings, debug menu, hide interface and photo
     /// mode keys; chat and players on a server; rotate item) rather than a read of the tick's actions (<see cref="Resolve"/>), as every other
     /// action's is, code mods' included. Select and Command are here because the host routes them as pointer buttons
-    /// (<c>HostInput.PlayerButton</c>). An action read on the tick stays out even when photo mode or the interface also checks its key (Screenshot,
+    /// (<c>HostInput.WorldButton</c>). An action read on the tick stays out even when photo mode or the interface also checks its key (Screenshot,
     /// Pause, QuickSave): its chord is taken at key-down for the tick. An action the game view handles only on key-down must be in one of these
     /// sets, or its chord is taken for the tick and its handler never sees it.
     /// </summary>
